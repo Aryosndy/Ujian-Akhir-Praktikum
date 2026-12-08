@@ -7,19 +7,20 @@ Created with QGIS2WebMap by NIKA.
 HOW TO OPEN IT
 --------------
 
-Upload this folder to a web server and open index.html from there. Keep index.html and onlymap.js together. Opening index.html straight off your disk will not work: browsers refuse to load the runtime that way, which is what the single-file export is for.
+Upload this folder to a web server and open index.html from there. Keep index.html and onlymap.js together. Opening index.html straight off your disk does not work in Chrome, Edge or Safari, which refuse to load the runtime that way (Firefox loads it); that is what the single-file export is for.
 
-It works in any modern web browser - Chrome, Edge, Firefox or Safari. You do not
-need QGIS, an account, or an internet connection.
+It works in any modern web browser - Chrome, Edge, Firefox or Safari. You do not need
+QGIS or an account, but you do need an internet connection: parts of this
+map are read from the web as it is used.
 
 
 WHAT IS IN THE FILE
 -------------------
 
-Everything. The map, its styling and all of its data are inside the file itself,
-which is why it works offline and why you can copy it anywhere.
+The map, its styling and the data it carries are in here, so you can copy it
+anywhere. What it reads from the web is listed under PRIVACY.
 
-This map is 9.3 MB and contains 142 map features.
+This map is 9.6 MB and contains 142 map features.
 
 
 PRIVACY
@@ -29,6 +30,11 @@ Opening this map sends one anonymous usage report to NIKA, who make the software
 that draws it. That report can say which version drew the map, how many layers
 and features it had, and the address of the page it ran on. It never contains
 the map's data, and never anything about who opened it.
+
+To draw the map, your browser also asks these servers for what it shows, so
+they see those requests and the part of the map being looked at:
+
+  - openstreetmap.org
 
 Nothing else leaves your machine.
 
@@ -53,4 +59,4 @@ Codex can edit it for you: ask it to read the file and change what you want.
   Guides:   https://docs.nikaplanet.com
   Hosting:  https://www.nikaplanet.com/onlymap
 
--- QGIS2WebMap by NIKA, OnlyMap runtime 0.13.1 (sha256 d224ea889c64b3f3)
+-- QGIS2WebMap by NIKA, OnlyMap runtime 0.13.4 (sha256 c016b3dc2274185c)
