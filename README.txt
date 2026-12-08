@@ -1,5 +1,5 @@
-Pemetaan Spasial Sarana, Prasarana, dan Potensi Wilayah Desa Mancagahar Berbasis WebGIS
-=======================================================================================
+Pengembangan WebGIS Inventarisasi Sarana dan Prasarana Dasar Desa Mancagahar
+============================================================================
 
 Created with QGIS2WebMap by NIKA.
 
@@ -20,7 +20,7 @@ WHAT IS IN THE FILE
 The map, its styling and the data it carries are in here, so you can copy it
 anywhere. What it reads from the web is listed under PRIVACY.
 
-This map is 9.6 MB and contains 142 map features.
+This map is 9.1 MB and contains 38 map features.
 
 
 PRIVACY
